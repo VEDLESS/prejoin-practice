@@ -1,11 +1,13 @@
 # Revvity – Pre-Joining Preparation
 
 **Author:** Vedant Anasune  
-**Role:** Full-stack AI Engineering Intern, Revvity (Joining: 4 January 2027)
+**Role:** Full-stack AI Engineering Intern, Revvity (Joining: 4 January 2027)  
+**Overall Progress:** 1/15 days completed (6.67%)  
+**Latest Completed Day:** Day 01 (Completed on 8 December 2026)
 
 ## Introduction
 
-This repository tracks my 15-day pre-joining preparation plan ahead of starting my Full-stack AI Engineering internship at Revvity. It serves as a structured workspace for daily notes, hands-on exercises, coding warm-ups, and self-assessments across core software engineering, web development, cloud infrastructure, and AI service fundamentals.
+This repository tracks my 15-day pre-joining preparation plan ahead of starting my Full-stack AI Engineering internship at Revvity. It serves as a structured workspace for daily notes, hands-on exercises, coding warm-ups, and self-assessments across core software engineering, web development, cloud infrastructure, and AI service fundamentals. Antigravity was used to assist with repository scaffolding and documentation organization, while I perform the practical exercises, setups, and coding tasks directly.
 
 ## Learning Objectives
 
@@ -18,7 +20,7 @@ This repository tracks my 15-day pre-joining preparation plan ahead of starting 
 
 ## Learning Roadmap
 
-- [ ] [Day 01 – Environment Setup, Terminal, Git Basics & AI-Assisted Learning](./day-01/)
+- [x] [Day 01 – Environment Setup, Terminal, Git Basics & AI-Assisted Learning](./day-01/) — Completed 8 December 2026 ([NOTES.md](./day-01/NOTES.md) | [TERMINAL_LOG.md](./day-01/TERMINAL_LOG.md))
 - [ ] [Day 02 – Git Branching, Pull Requests & Python Basics](./day-02/)
 - [ ] [Day 03 – Modern JavaScript Essentials](./day-03/)
 - [ ] [Day 04 – Async JavaScript & Node.js Fundamentals](./day-04/)
@@ -41,7 +43,8 @@ prejoin-practice/
 ├── README.md
 ├── .gitignore
 ├── day-01/
-│   └── NOTES.md
+│   ├── NOTES.md
+│   └── TERMINAL_LOG.md
 ├── day-02/
 │   └── NOTES.md
 ├── day-03/
