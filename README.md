@@ -1,0 +1,128 @@
+# Revvity – Pre-Joining Preparation
+
+**Author:** Vedant Anasune  
+**Role:** Full-stack AI Engineering Intern, Revvity (Joining: 4 January 2027)
+
+## Introduction
+
+This repository tracks my 15-day pre-joining preparation plan ahead of starting my Full-stack AI Engineering internship at Revvity. It serves as a structured workspace for daily notes, hands-on exercises, coding warm-ups, and self-assessments across core software engineering, web development, cloud infrastructure, and AI service fundamentals.
+
+## Learning Objectives
+
+- Set up a reliable local development environment with Git, Node.js, TypeScript, Python, and Docker.
+- Strengthen fluency in Git workflows, terminal usage, and disciplined AI-assisted learning.
+- Build solid foundations in modern JavaScript, asynchronous programming, TypeScript, OOP, SOLID principles, and design patterns.
+- Practise unit testing, REST API integration, and frontend development with React and Tailwind CSS.
+- Understand containerization, AWS core services (IAM, compute, storage, databases, serverless, monitoring, and AI services), Infrastructure as Code, CI/CD, and system design basics.
+- Maintain consistent daily problem-solving practice through coding warm-ups.
+
+## Learning Roadmap
+
+- [ ] [Day 01 – Environment Setup, Terminal, Git Basics & AI-Assisted Learning](./day-01/)
+- [ ] [Day 02 – Git Branching, Pull Requests & Python Basics](./day-02/)
+- [ ] [Day 03 – Modern JavaScript Essentials](./day-03/)
+- [ ] [Day 04 – Async JavaScript & Node.js Fundamentals](./day-04/)
+- [ ] [Day 05 – TypeScript Basics](./day-05/)
+- [ ] [Day 06 – Intermediate TypeScript & Project Tooling](./day-06/)
+- [ ] [Day 07 – OOP in TypeScript & SOLID Principles](./day-07/)
+- [ ] [Day 08 – Design Patterns & Unit Testing](./day-08/)
+- [ ] [Day 09 – HTTP, REST APIs & API Clients](./day-09/)
+- [ ] [Day 10 – React Fundamentals & Tailwind CSS](./day-10/)
+- [ ] [Day 11 – Docker & Containerization](./day-11/)
+- [ ] [Day 12 – Cloud Basics, IAM & Compute](./day-12/)
+- [ ] [Day 13 – Storage & Databases: S3, DynamoDB, RDS](./day-13/)
+- [ ] [Day 14 – Serverless, Event-Driven Design, Monitoring & AWS AI Services](./day-14/)
+- [ ] [Day 15 – System Design, IaC, CI/CD & Final Review](./day-15/)
+
+## Repository Structure
+
+```text
+prejoin-practice/
+├── README.md
+├── .gitignore
+├── day-01/
+│   └── NOTES.md
+├── day-02/
+│   └── NOTES.md
+├── day-03/
+│   └── NOTES.md
+├── day-04/
+│   └── NOTES.md
+├── day-05/
+│   └── NOTES.md
+├── day-06/
+│   └── NOTES.md
+├── day-07/
+│   └── NOTES.md
+├── day-08/
+│   └── NOTES.md
+├── day-09/
+│   └── NOTES.md
+├── day-10/
+│   └── NOTES.md
+├── day-11/
+│   └── NOTES.md
+├── day-12/
+│   └── NOTES.md
+├── day-13/
+│   └── NOTES.md
+├── day-14/
+│   └── NOTES.md
+└── day-15/
+    └── NOTES.md
+```
+
+## Daily Learning Approach
+
+1. Review the day's learning objectives before starting.
+2. Study the core concepts and complete the hands-on exercises locally.
+3. From Day 3 onward, complete one daily coding warm-up problem and document the approach, complexity, and edge cases.
+4. Record commands, snippets, key insights, and unresolved questions in that day's `NOTES.md`.
+5. Answer the self-check questions independently without relying on copied answers.
+6. Commit progress cleanly at the end of each session and update the roadmap checkboxes as each day is completed.
+
+## Coding Warm-Up Progress Tracker (Days 3–15)
+
+Target: minimum 13 problems solved and documented.
+
+| Day | Problem Name | Difficulty | Link | Status |
+| --- | --- | --- | --- | --- |
+| Day 03 | | | | [ ] |
+| Day 04 | | | | [ ] |
+| Day 05 | | | | [ ] |
+| Day 06 | | | | [ ] |
+| Day 07 | | | | [ ] |
+| Day 08 | | | | [ ] |
+| Day 09 | | | | [ ] |
+| Day 10 | | | | [ ] |
+| Day 11 | | | | [ ] |
+| Day 12 | | | | [ ] |
+| Day 13 | | | | [ ] |
+| Day 14 | | | | [ ] |
+| Day 15 | | | | [ ] |
+
+## Final Self-Assessment
+
+Rate confidence from 1 (needs foundational review) to 5 (ready to apply independently) upon completing the 15-day plan:
+
+| Area | Rating (1–5) | Notes |
+| --- | --- | --- |
+| Terminal & Git Workflows | / 5 | |
+| Python Basics | / 5 | |
+| Modern & Async JavaScript / Node.js | / 5 | |
+| TypeScript, OOP & SOLID Principles | / 5 | |
+| Design Patterns & Unit Testing | / 5 | |
+| HTTP, REST APIs & React / Tailwind CSS | / 5 | |
+| Docker & Containerization | / 5 | |
+| AWS Core Services & Serverless | / 5 | |
+| System Design, IaC & CI/CD | / 5 | |
+
+## Key Learnings and Topics to Revisit
+
+### Key Learnings
+
+- 
+
+### Topics to Revisit
+
+- 
