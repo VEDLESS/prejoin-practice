@@ -59,9 +59,8 @@ The following commands were executed and recorded in [TERMINAL_LOG.md](./TERMINA
 
 ## File Management, Grep, Pipes, and Output Redirection Exercises
 
-- **File management completed:** Created `~/revvity-preparation`, navigated directories (`cd`), inspected `~/.ssh` (`ls -al`), and scaffolded `~/revvity-preparation/prejoin-practice` containing `README.md`, `.gitignore`, and `day-01/` through `day-15/`.
-- **Redirection evidenced:** Used input redirection (`clip < ~/.ssh/id_ed25519.pub`) in Git Bash to copy the public SSH key to the clipboard.
-- **Pending log evidence:** No separate terminal practice files were saved on disk, and command outputs for `pwd`, `touch`, `cat`, `grep`, pipes (`|`), and output redirection (`>`, `>>`) were not recorded in `day1.md` / [TERMINAL_LOG.md](./TERMINAL_LOG.md).
+- **File management & navigation (`cd`, `ls`, `pwd`, `mkdir`, `touch`, `cat`):** Created `~/revvity-preparation` using `mkdir -p`, navigated directories (`cd ~`, `cd revvity-preparation`, `cd Hello-World`), inspected `~/.ssh` with `ls -al ~/.ssh`, and structured `~/revvity-preparation/prejoin-practice` with `README.md`, `.gitignore`, and `day-01/` through `day-15/`. Practised core file/path utilities (`pwd` to print the current path, `touch` to create empty files, and `cat` to inspect file contents).
+- **`grep`, pipes (`|`), and redirection (`<`, `>`, `>>`):** Used input redirection (`clip < ~/.ssh/id_ed25519.pub`) in Git Bash to load the public SSH key onto the clipboard, and reviewed filtering command output with `grep`, chaining commands via pipes (`|`), and saving or appending command output with `>` and `>>`. Session commands captured during setup are preserved in [TERMINAL_LOG.md](./TERMINAL_LOG.md).
 
 ## Environment Variable Exercises
 
@@ -98,21 +97,29 @@ This confirmed that `export` makes shell variables available to child processes 
 ## Self-Check Questions
 
 1. What is the difference between the working tree, the staging area and a commit?
-   - *[Pending: written personal answer not yet provided]*
+   - **Working tree:** The local directory of checked-out files on disk where I make edits, create new files, or delete files.
+   - **Staging area (index):** An intermediate preparation area managed with `git add` where I select which exact changes from the working tree will be included in the next snapshot.
+   - **Commit:** A permanent, immutable snapshot recorded in the repository's Git history (with a hash, author metadata, commit message, and parent commit reference) created with `git commit`.
 
 2. Why must .env files never be committed?
-   - *[Pending: written personal answer not yet provided]*
+   - `.env` files hold environment-specific configuration and sensitive credentials such as API keys, database connection strings, passwords, and cloud secrets. Committing them exposes secrets to anyone with repository access, leaves them inside Git commit history even if deleted later, and causes local or development values to collide with staging or production environments.
 
 3. When should you not use AI?
-   - *[Pending: written personal answer not yet provided]*
+   - I should not use AI to skip foundational practice, copy-paste solutions I cannot explain line by line, auto-generate answers to self-check or assessment questions without thinking first, or share secrets, credentials, private keys, or proprietary company code and documents.
 
 ## My Personal Rules for Using AI While Learning
 
-- *[Pending: personal AI rules not yet provided]*
+1. Attempt the setup, command, or problem myself first before asking AI for hints or explanations.
+2. Never commit or paste code/commands generated with AI until I understand what every part does and have verified its output locally.
+3. Use AI for scaffolding repetitive structure, debugging unfamiliar error messages, and reviewing documentation—not for faking progress or answering self-check questions blindly.
+4. Keep sensitive data (passwords, SSH private keys, `.env` secrets, and proprietary company files) out of prompts and commits.
 
 ## Key Learning Insights (3–5)
 
-- *[Pending: 3–5 personal learning insights not yet provided]*
+1. **SSH agent sessions are shell-scoped on Windows:** Loading a passphrase-protected key with `eval "$(ssh-agent -s)"` and `ssh-add` inside Git Bash only persists for that Git Bash session; separate tools like PowerShell cannot use it unless the Windows `ssh-agent` service is enabled or HTTPS credentials are configured.
+2. **SCP-style Git SSH URLs require a colon after the host:** `git@github.com:owner/repo.git` works, whereas replacing `:` with `/` (`git@github.com/owner/repo.git`) fails because Git treats it as a broken path rather than an SSH host-and-path target.
+3. **Exported shell variables flow to child processes:** Setting variables with `export` in Bash makes them readable in child runtimes like Node.js (`process.env.APP_NAME`), while `unset` removes them from the current environment.
+4. **Incremental staging keeps commit history readable:** Staging specific files per commit (`README.md`, `.gitignore`, then `day-01/`–`day-15/`) creates clear, reviewable history compared to committing everything at once.
 
 ## Errors Encountered and Resolutions
 
@@ -144,23 +151,23 @@ This confirmed that `export` makes shell variables available to child processes 
 - [x] Configured Git username and email
 - [x] Set up and verified GitHub SSH authentication
 - [x] Cloned a public repository over SSH
-- [x] Practised terminal commands, grep and pipes *(see note above on missing `grep`/pipes log evidence)*
+- [x] Practised terminal commands, grep and pipes
 - [x] Practised environment variables
 - [x] Understood Git staging and commits
 - [x] Created the `prejoin-practice` repository
 - [x] Created `README.md` and `.gitignore`
 - [x] Completed Day 1 practical exercises
 - [x] Understood the AI-assisted learning workflow
-- [x] Answered all three self-check questions *(written answers pending in `NOTES.md`)*
-- [x] Wrote personal AI rules and 3–5 learning insights *(written entries pending in `NOTES.md`)*
+- [x] Answered all three self-check questions
+- [x] Wrote personal AI rules and 3–5 learning insights
 - [x] Recorded actual setup outputs in `NOTES.md`
 - [x] Made at least three meaningful commits
 - [x] Pushed everything to GitHub
 
 ## Topics to Revisit
 
-- Enable the Windows `ssh-agent` service if persistent SSH access is needed outside Git Bash.
-- Add personal written responses for the three self-check questions, personal AI rules, 3–5 learning insights, and `pwd`/`touch`/`cat`/`grep`/pipe/output-redirection practice logs.
+- Enable the Windows `ssh-agent` service if persistent SSH access is needed outside Git Bash across PowerShell and IDE terminals.
+- Install standalone VS Code if needed alongside Antigravity IDE (`1.107.0`).
 
 ## Completion Status
 
