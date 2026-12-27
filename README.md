@@ -2,8 +2,8 @@
 
 **Author:** Vedant Anasune  
 **Role:** Full-stack AI Engineering Intern, Revvity (Joining: 4 January 2027)  
-**Overall Progress:** 1/15 days completed (6.67%)  
-**Latest Completed Day:** Day 01 (Completed on 8 December 2026)
+**Overall Progress:** 2/15 days completed (13.33%)  
+**Latest Completed Day:** Day 02 (Completed on 27 December 2026)
 
 ## Introduction
 
@@ -21,7 +21,7 @@ This repository tracks my 15-day pre-joining preparation plan ahead of starting 
 ## Learning Roadmap
 
 - [x] [Day 01 – Environment Setup, Terminal, Git Basics & AI-Assisted Learning](./day-01/) — Completed 8 December 2026 ([NOTES.md](./day-01/NOTES.md) | [TERMINAL_LOG.md](./day-01/TERMINAL_LOG.md))
-- [ ] [Day 02 – Git Branching, Pull Requests & Python Basics](./day-02/)
+- [x] [Day 02 – Git Branching, Pull Requests & Python Basics](./day-02/) — Completed 27 December 2026 ([NOTES.md](./day-02/NOTES.md) | [python-practice](./day-02/python-practice/))
 - [ ] [Day 03 – Modern JavaScript Essentials](./day-03/)
 - [ ] [Day 04 – Async JavaScript & Node.js Fundamentals](./day-04/)
 - [ ] [Day 05 – TypeScript Basics](./day-05/)
@@ -46,7 +46,12 @@ prejoin-practice/
 │   ├── NOTES.md
 │   └── TERMINAL_LOG.md
 ├── day-02/
-│   └── NOTES.md
+│   ├── NOTES.md
+│   └── python-practice/
+│       ├── basics.py
+│       ├── data_structures.py
+│       ├── file_and_json_utils.py
+│       └── test_day02.py
 ├── day-03/
 │   └── NOTES.md
 ├── day-04/
