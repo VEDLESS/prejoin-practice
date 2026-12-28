@@ -2,8 +2,8 @@
 
 **Author:** Vedant Anasune  
 **Role:** Full-stack AI Engineering Intern, Revvity (Joining: 4 January 2027)  
-**Overall Progress:** 3/15 days completed (20.00%)  
-**Latest Completed Day:** Day 03 (Completed on 28 December 2026)
+**Overall Progress:** 4/15 days completed (26.67%)  
+**Latest Completed Day:** Day 04 (Completed on 28 December 2026)
 
 ## Introduction
 
@@ -23,7 +23,7 @@ This repository tracks my 15-day pre-joining preparation plan ahead of starting 
 - [x] [Day 01 – Environment Setup, Terminal, Git Basics & AI-Assisted Learning](./day-01/) — Completed 8 December 2026 ([NOTES.md](./day-01/NOTES.md) | [TERMINAL_LOG.md](./day-01/TERMINAL_LOG.md))
 - [x] [Day 02 – Git Branching, Pull Requests & Python Basics](./day-02/) — Completed 27 December 2026 ([NOTES.md](./day-02/NOTES.md) | [python-practice](./day-02/python-practice/))
 - [x] [Day 03 – Modern JavaScript Essentials](./day-03/) — Completed 28 December 2026 ([NOTES.md](./day-03/NOTES.md) | [js-practice](./day-03/js-practice/))
-- [ ] [Day 04 – Async JavaScript & Node.js Fundamentals](./day-04/)
+- [x] [Day 04 – Async JavaScript & Node.js Fundamentals](./day-04/) — Completed 28 December 2026 ([NOTES.md](./day-04/NOTES.md) | [async-node-practice](./day-04/async-node-practice/))
 - [ ] [Day 05 – TypeScript Basics](./day-05/)
 - [ ] [Day 06 – Intermediate TypeScript & Project Tooling](./day-06/)
 - [ ] [Day 07 – OOP in TypeScript & SOLID Principles](./day-07/)
@@ -60,7 +60,13 @@ prejoin-practice/
 │       ├── test_day03.test.js
 │       └── warmup_two_sum.js
 ├── day-04/
-│   └── NOTES.md
+│   ├── NOTES.md
+│   └── async-node-practice/
+│       ├── async_patterns.js
+│       ├── node_fundamentals.js
+│       ├── package.json
+│       ├── test_day04.test.js
+│       └── warmup_valid_parentheses.js
 ├── day-05/
 │   └── NOTES.md
 ├── day-06/
@@ -101,7 +107,7 @@ Target: minimum 13 problems solved and documented.
 | Day | Problem Name | Difficulty | Link | Status |
 | --- | --- | --- | --- | --- |
 | Day 03 | Two Sum | Easy | https://leetcode.com/problems/two-sum/ | [x] |
-| Day 04 | | | | [ ] |
+| Day 04 | Valid Parentheses | Easy | https://leetcode.com/problems/valid-parentheses/ | [x] |
 | Day 05 | | | | [ ] |
 | Day 06 | | | | [ ] |
 | Day 07 | | | | [ ] |
