@@ -2,8 +2,8 @@
 
 **Author:** Vedant Anasune  
 **Role:** Full-stack AI Engineering Intern, Revvity (Joining: 4 January 2027)  
-**Overall Progress:** 4/15 days completed (26.67%)  
-**Latest Completed Day:** Day 04 (Completed on 28 December 2026)
+**Overall Progress:** 5/15 days completed (33.33%)  
+**Latest Completed Day:** Day 05 (Completed on 28 December 2026)
 
 ## Introduction
 
@@ -24,7 +24,7 @@ This repository tracks my 15-day pre-joining preparation plan ahead of starting 
 - [x] [Day 02 – Git Branching, Pull Requests & Python Basics](./day-02/) — Completed 27 December 2026 ([README.md](./day-02/README.md) | [NOTES.md](./day-02/NOTES.md) | [TERMINAL_LOG.md](./day-02/TERMINAL_LOG.md) | [python-practice](./day-02/python-practice/))
 - [x] [Day 03 – Modern JavaScript Essentials](./day-03/) — Completed 28 December 2026 ([README.md](./day-03/README.md) | [NOTES.md](./day-03/NOTES.md) | [TERMINAL_LOG.md](./day-03/TERMINAL_LOG.md) | [js-practice](./day-03/js-practice/))
 - [x] [Day 04 – Async JavaScript & Node.js Fundamentals](./day-04/) — Completed 28 December 2026 ([README.md](./day-04/README.md) | [NOTES.md](./day-04/NOTES.md) | [TERMINAL_LOG.md](./day-04/TERMINAL_LOG.md) | [async-node-practice](./day-04/async-node-practice/))
-- [ ] [Day 05 – TypeScript Basics](./day-05/)
+- [x] [Day 05 – TypeScript Basics](./day-05/) — Completed 28 December 2026 ([README.md](./day-05/README.md) | [NOTES.md](./day-05/NOTES.md) | [TERMINAL_LOG.md](./day-05/TERMINAL_LOG.md) | [ts-practice](./day-05/ts-practice/))
 - [ ] [Day 06 – Intermediate TypeScript & Project Tooling](./day-06/)
 - [ ] [Day 07 – OOP in TypeScript & SOLID Principles](./day-07/)
 - [ ] [Day 08 – Design Patterns & Unit Testing](./day-08/)
@@ -75,7 +75,16 @@ prejoin-practice/
 │       ├── test_day04.test.js
 │       └── warmup_valid_parentheses.js
 ├── day-05/
-│   └── NOTES.md
+│   ├── README.md
+│   ├── NOTES.md
+│   ├── TERMINAL_LOG.md
+│   └── ts-practice/
+│       ├── package-lock.json
+│       ├── package.json
+│       ├── test_day05.test.ts
+│       ├── ts_basics.ts
+│       ├── tsconfig.json
+│       └── warmup_best_time_stock.ts
 ├── day-06/
 │   └── NOTES.md
 ├── day-07/
@@ -115,7 +124,7 @@ Target: minimum 13 problems solved and documented.
 | --- | --- | --- | --- | --- |
 | Day 03 | Two Sum | Easy | https://leetcode.com/problems/two-sum/ | [x] |
 | Day 04 | Valid Parentheses | Easy | https://leetcode.com/problems/valid-parentheses/ | [x] |
-| Day 05 | | | | [ ] |
+| Day 05 | Best Time to Buy and Sell Stock | Easy | https://leetcode.com/problems/best-time-to-buy-and-sell-stock/ | [x] |
 | Day 06 | | | | [ ] |
 | Day 07 | | | | [ ] |
 | Day 08 | | | | [ ] |
