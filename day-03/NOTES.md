@@ -4,6 +4,8 @@
 
 - **Completion date:** 28 December 2026
 - **Completion status:** Completed
+- **Folder overview:** [README.md](./README.md)
+- **Terminal session log:** [TERMINAL_LOG.md](./TERMINAL_LOG.md)
 
 ## Learning Objectives
 

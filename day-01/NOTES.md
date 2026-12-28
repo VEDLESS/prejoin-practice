@@ -4,6 +4,7 @@
 
 - **Completion date:** 8 December 2026
 - **Completion status:** Completed (`19/19` tasks — `100%`)
+- **Folder overview:** [README.md](./README.md)
 - **Terminal session log:** [TERMINAL_LOG.md](./TERMINAL_LOG.md)
 
 ## Summary

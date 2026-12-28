@@ -20,10 +20,10 @@ This repository tracks my 15-day pre-joining preparation plan ahead of starting 
 
 ## Learning Roadmap
 
-- [x] [Day 01 – Environment Setup, Terminal, Git Basics & AI-Assisted Learning](./day-01/) — Completed 8 December 2026 ([NOTES.md](./day-01/NOTES.md) | [TERMINAL_LOG.md](./day-01/TERMINAL_LOG.md))
-- [x] [Day 02 – Git Branching, Pull Requests & Python Basics](./day-02/) — Completed 27 December 2026 ([NOTES.md](./day-02/NOTES.md) | [python-practice](./day-02/python-practice/))
-- [x] [Day 03 – Modern JavaScript Essentials](./day-03/) — Completed 28 December 2026 ([NOTES.md](./day-03/NOTES.md) | [js-practice](./day-03/js-practice/))
-- [x] [Day 04 – Async JavaScript & Node.js Fundamentals](./day-04/) — Completed 28 December 2026 ([NOTES.md](./day-04/NOTES.md) | [async-node-practice](./day-04/async-node-practice/))
+- [x] [Day 01 – Environment Setup, Terminal, Git Basics & AI-Assisted Learning](./day-01/) — Completed 8 December 2026 ([README.md](./day-01/README.md) | [NOTES.md](./day-01/NOTES.md) | [TERMINAL_LOG.md](./day-01/TERMINAL_LOG.md))
+- [x] [Day 02 – Git Branching, Pull Requests & Python Basics](./day-02/) — Completed 27 December 2026 ([README.md](./day-02/README.md) | [NOTES.md](./day-02/NOTES.md) | [TERMINAL_LOG.md](./day-02/TERMINAL_LOG.md) | [python-practice](./day-02/python-practice/))
+- [x] [Day 03 – Modern JavaScript Essentials](./day-03/) — Completed 28 December 2026 ([README.md](./day-03/README.md) | [NOTES.md](./day-03/NOTES.md) | [TERMINAL_LOG.md](./day-03/TERMINAL_LOG.md) | [js-practice](./day-03/js-practice/))
+- [x] [Day 04 – Async JavaScript & Node.js Fundamentals](./day-04/) — Completed 28 December 2026 ([README.md](./day-04/README.md) | [NOTES.md](./day-04/NOTES.md) | [TERMINAL_LOG.md](./day-04/TERMINAL_LOG.md) | [async-node-practice](./day-04/async-node-practice/))
 - [ ] [Day 05 – TypeScript Basics](./day-05/)
 - [ ] [Day 06 – Intermediate TypeScript & Project Tooling](./day-06/)
 - [ ] [Day 07 – OOP in TypeScript & SOLID Principles](./day-07/)
@@ -43,24 +43,31 @@ prejoin-practice/
 ├── README.md
 ├── .gitignore
 ├── day-01/
+│   ├── README.md
 │   ├── NOTES.md
 │   └── TERMINAL_LOG.md
 ├── day-02/
+│   ├── README.md
 │   ├── NOTES.md
+│   ├── TERMINAL_LOG.md
 │   └── python-practice/
 │       ├── basics.py
 │       ├── data_structures.py
 │       ├── file_and_json_utils.py
 │       └── test_day02.py
 ├── day-03/
+│   ├── README.md
 │   ├── NOTES.md
+│   ├── TERMINAL_LOG.md
 │   └── js-practice/
 │       ├── essentials.js
 │       ├── package.json
 │       ├── test_day03.test.js
 │       └── warmup_two_sum.js
 ├── day-04/
+│   ├── README.md
 │   ├── NOTES.md
+│   ├── TERMINAL_LOG.md
 │   └── async-node-practice/
 │       ├── async_patterns.js
 │       ├── node_fundamentals.js
