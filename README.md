@@ -2,8 +2,8 @@
 
 **Author:** Vedant Anasune  
 **Role:** Full-stack AI Engineering Intern, Revvity (Joining: 4 January 2027)  
-**Overall Progress:** 2/15 days completed (13.33%)  
-**Latest Completed Day:** Day 02 (Completed on 27 December 2026)
+**Overall Progress:** 3/15 days completed (20.00%)  
+**Latest Completed Day:** Day 03 (Completed on 28 December 2026)
 
 ## Introduction
 
@@ -22,7 +22,7 @@ This repository tracks my 15-day pre-joining preparation plan ahead of starting 
 
 - [x] [Day 01 – Environment Setup, Terminal, Git Basics & AI-Assisted Learning](./day-01/) — Completed 8 December 2026 ([NOTES.md](./day-01/NOTES.md) | [TERMINAL_LOG.md](./day-01/TERMINAL_LOG.md))
 - [x] [Day 02 – Git Branching, Pull Requests & Python Basics](./day-02/) — Completed 27 December 2026 ([NOTES.md](./day-02/NOTES.md) | [python-practice](./day-02/python-practice/))
-- [ ] [Day 03 – Modern JavaScript Essentials](./day-03/)
+- [x] [Day 03 – Modern JavaScript Essentials](./day-03/) — Completed 28 December 2026 ([NOTES.md](./day-03/NOTES.md) | [js-practice](./day-03/js-practice/))
 - [ ] [Day 04 – Async JavaScript & Node.js Fundamentals](./day-04/)
 - [ ] [Day 05 – TypeScript Basics](./day-05/)
 - [ ] [Day 06 – Intermediate TypeScript & Project Tooling](./day-06/)
@@ -53,7 +53,12 @@ prejoin-practice/
 │       ├── file_and_json_utils.py
 │       └── test_day02.py
 ├── day-03/
-│   └── NOTES.md
+│   ├── NOTES.md
+│   └── js-practice/
+│       ├── essentials.js
+│       ├── package.json
+│       ├── test_day03.test.js
+│       └── warmup_two_sum.js
 ├── day-04/
 │   └── NOTES.md
 ├── day-05/
@@ -95,7 +100,7 @@ Target: minimum 13 problems solved and documented.
 
 | Day | Problem Name | Difficulty | Link | Status |
 | --- | --- | --- | --- | --- |
-| Day 03 | | | | [ ] |
+| Day 03 | Two Sum | Easy | https://leetcode.com/problems/two-sum/ | [x] |
 | Day 04 | | | | [ ] |
 | Day 05 | | | | [ ] |
 | Day 06 | | | | [ ] |
