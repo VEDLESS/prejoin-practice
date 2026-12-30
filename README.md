@@ -2,8 +2,8 @@
 
 **Author:** Vedant Anasune  
 **Role:** Full-stack AI Engineering Intern, Revvity (Joining: 4 January 2027)  
-**Overall Progress:** 9/15 days completed (60.00%)  
-**Latest Completed Day:** Day 09 (Completed on 30 December 2026)
+**Overall Progress:** 10/15 days completed (66.67%)  
+**Latest Completed Day:** Day 10 (Completed on 30 December 2026)
 
 ## Introduction
 
@@ -29,7 +29,7 @@ This repository tracks my 15-day pre-joining preparation plan ahead of starting 
 - [x] [Day 07 – OOP in TypeScript & SOLID Principles](./day-07/) — Completed 29 December 2026 ([README.md](./day-07/README.md) | [NOTES.md](./day-07/NOTES.md) | [TERMINAL_LOG.md](./day-07/TERMINAL_LOG.md) | [oop-solid-practice](./day-07/oop-solid-practice/))
 - [x] [Day 08 – Design Patterns & Unit Testing](./day-08/) — Completed 30 December 2026 ([README.md](./day-08/README.md) | [NOTES.md](./day-08/NOTES.md) | [TERMINAL_LOG.md](./day-08/TERMINAL_LOG.md) | [design-patterns-testing](./day-08/design-patterns-testing/))
 - [x] [Day 09 – HTTP, REST APIs & API Clients](./day-09/) — Completed 30 December 2026 ([README.md](./day-09/README.md) | [NOTES.md](./day-09/NOTES.md) | [TERMINAL_LOG.md](./day-09/TERMINAL_LOG.md) | [rest-api-practice](./day-09/rest-api-practice/))
-- [ ] [Day 10 – React Fundamentals & Tailwind CSS](./day-10/)
+- [x] [Day 10 – React Fundamentals & Tailwind CSS](./day-10/) — Completed 30 December 2026 ([README.md](./day-10/README.md) | [NOTES.md](./day-10/NOTES.md) | [TERMINAL_LOG.md](./day-10/TERMINAL_LOG.md) | [react-tailwind-practice](./day-10/react-tailwind-practice/))
 - [ ] [Day 11 – Docker & Containerization](./day-11/)
 - [ ] [Day 12 – Cloud Basics, IAM & Compute](./day-12/)
 - [ ] [Day 13 – Storage & Databases: S3, DynamoDB, RDS](./day-13/)
@@ -136,7 +136,20 @@ prejoin-practice/
 │           ├── test_day09.test.ts
 │           └── warmup_merge_intervals.ts
 ├── day-10/
-│   └── NOTES.md
+│   ├── README.md
+│   ├── NOTES.md
+│   ├── TERMINAL_LOG.md
+│   └── react-tailwind-practice/
+│       ├── index.html
+│       ├── package-lock.json
+│       ├── package.json
+│       ├── tsconfig.json
+│       └── src/
+│           ├── App.tsx
+│           ├── styles.css
+│           ├── taskState.ts
+│           ├── test_day10.test.ts
+│           └── warmup_product_except_self.ts
 ├── day-11/
 │   └── NOTES.md
 ├── day-12/
@@ -171,7 +184,7 @@ Target: minimum 13 problems solved and documented.
 | Day 07 | Contains Duplicate | Easy | https://leetcode.com/problems/contains-duplicate/ | [x] |
 | Day 08 | Maximum Subarray | Medium | https://leetcode.com/problems/maximum-subarray/ | [x] |
 | Day 09 | Merge Intervals | Medium | https://leetcode.com/problems/merge-intervals/ | [x] |
-| Day 10 | | | | [ ] |
+| Day 10 | Product of Array Except Self | Medium | https://leetcode.com/problems/product-of-array-except-self/ | [x] |
 | Day 11 | | | | [ ] |
 | Day 12 | | | | [ ] |
 | Day 13 | | | | [ ] |
