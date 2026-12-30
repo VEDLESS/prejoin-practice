@@ -2,8 +2,8 @@
 
 **Author:** Vedant Anasune  
 **Role:** Full-stack AI Engineering Intern, Revvity (Joining: 4 January 2027)  
-**Overall Progress:** 7/15 days completed (46.67%)  
-**Latest Completed Day:** Day 07 (Completed on 29 December 2026)
+**Overall Progress:** 8/15 days completed (53.33%)  
+**Latest Completed Day:** Day 08 (Completed on 30 December 2026)
 
 ## Introduction
 
@@ -27,7 +27,7 @@ This repository tracks my 15-day pre-joining preparation plan ahead of starting 
 - [x] [Day 05 – TypeScript Basics](./day-05/) — Completed 28 December 2026 ([README.md](./day-05/README.md) | [NOTES.md](./day-05/NOTES.md) | [TERMINAL_LOG.md](./day-05/TERMINAL_LOG.md) | [ts-practice](./day-05/ts-practice/))
 - [x] [Day 06 – Intermediate TypeScript & Project Tooling](./day-06/) — Completed 29 December 2026 ([README.md](./day-06/README.md) | [NOTES.md](./day-06/NOTES.md) | [TERMINAL_LOG.md](./day-06/TERMINAL_LOG.md) | [ts-tooling-practice](./day-06/ts-tooling-practice/))
 - [x] [Day 07 – OOP in TypeScript & SOLID Principles](./day-07/) — Completed 29 December 2026 ([README.md](./day-07/README.md) | [NOTES.md](./day-07/NOTES.md) | [TERMINAL_LOG.md](./day-07/TERMINAL_LOG.md) | [oop-solid-practice](./day-07/oop-solid-practice/))
-- [ ] [Day 08 – Design Patterns & Unit Testing](./day-08/)
+- [x] [Day 08 – Design Patterns & Unit Testing](./day-08/) — Completed 30 December 2026 ([README.md](./day-08/README.md) | [NOTES.md](./day-08/NOTES.md) | [TERMINAL_LOG.md](./day-08/TERMINAL_LOG.md) | [design-patterns-testing](./day-08/design-patterns-testing/))
 - [ ] [Day 09 – HTTP, REST APIs & API Clients](./day-09/)
 - [ ] [Day 10 – React Fundamentals & Tailwind CSS](./day-10/)
 - [ ] [Day 11 – Docker & Containerization](./day-11/)
@@ -111,7 +111,17 @@ prejoin-practice/
 │           ├── test_day07.test.ts
 │           └── warmup_contains_duplicate.ts
 ├── day-08/
-│   └── NOTES.md
+│   ├── README.md
+│   ├── NOTES.md
+│   ├── TERMINAL_LOG.md
+│   └── design-patterns-testing/
+│       ├── package-lock.json
+│       ├── package.json
+│       ├── tsconfig.json
+│       └── src/
+│           ├── patterns.ts
+│           ├── test_day08.test.ts
+│           └── warmup_max_subarray.ts
 ├── day-09/
 │   └── NOTES.md
 ├── day-10/
@@ -148,7 +158,7 @@ Target: minimum 13 problems solved and documented.
 | Day 05 | Best Time to Buy and Sell Stock | Easy | https://leetcode.com/problems/best-time-to-buy-and-sell-stock/ | [x] |
 | Day 06 | Valid Anagram | Easy | https://leetcode.com/problems/valid-anagram/ | [x] |
 | Day 07 | Contains Duplicate | Easy | https://leetcode.com/problems/contains-duplicate/ | [x] |
-| Day 08 | | | | [ ] |
+| Day 08 | Maximum Subarray | Medium | https://leetcode.com/problems/maximum-subarray/ | [x] |
 | Day 09 | | | | [ ] |
 | Day 10 | | | | [ ] |
 | Day 11 | | | | [ ] |
