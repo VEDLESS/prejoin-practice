@@ -2,8 +2,8 @@
 
 **Author:** Vedant Anasune  
 **Role:** Full-stack AI Engineering Intern, Revvity (Joining: 4 January 2027)  
-**Overall Progress:** 11/15 days completed (73.33%)  
-**Latest Completed Day:** Day 11 (Completed on 31 December 2026)
+**Overall Progress:** 12/15 days completed (80.00%)  
+**Latest Completed Day:** Day 12 (Completed on 31 December 2026)
 
 ## Introduction
 
@@ -31,7 +31,7 @@ This repository tracks my 15-day pre-joining preparation plan ahead of starting 
 - [x] [Day 09 – HTTP, REST APIs & API Clients](./day-09/) — Completed 30 December 2026 ([README.md](./day-09/README.md) | [NOTES.md](./day-09/NOTES.md) | [TERMINAL_LOG.md](./day-09/TERMINAL_LOG.md) | [rest-api-practice](./day-09/rest-api-practice/))
 - [x] [Day 10 – React Fundamentals & Tailwind CSS](./day-10/) — Completed 30 December 2026 ([README.md](./day-10/README.md) | [NOTES.md](./day-10/NOTES.md) | [TERMINAL_LOG.md](./day-10/TERMINAL_LOG.md) | [react-tailwind-practice](./day-10/react-tailwind-practice/))
 - [x] [Day 11 – Docker & Containerization](./day-11/) — Completed 31 December 2026 ([README.md](./day-11/README.md) | [NOTES.md](./day-11/NOTES.md) | [TERMINAL_LOG.md](./day-11/TERMINAL_LOG.md) | [docker-practice](./day-11/docker-practice/))
-- [ ] [Day 12 – Cloud Basics, IAM & Compute](./day-12/)
+- [x] [Day 12 – Cloud Basics, IAM & Compute](./day-12/) — Completed 31 December 2026 ([README.md](./day-12/README.md) | [NOTES.md](./day-12/NOTES.md) | [TERMINAL_LOG.md](./day-12/TERMINAL_LOG.md) | [cloud-iam-compute](./day-12/cloud-iam-compute/))
 - [ ] [Day 13 – Storage & Databases: S3, DynamoDB, RDS](./day-13/)
 - [ ] [Day 14 – Serverless, Event-Driven Design, Monitoring & AWS AI Services](./day-14/)
 - [ ] [Day 15 – System Design, IaC, CI/CD & Final Review](./day-15/)
@@ -167,7 +167,21 @@ prejoin-practice/
 │           ├── test_day11.test.ts
 │           └── warmup_group_anagrams.ts
 ├── day-12/
-│   └── NOTES.md
+│   ├── README.md
+│   ├── NOTES.md
+│   ├── TERMINAL_LOG.md
+│   └── cloud-iam-compute/
+│       ├── package-lock.json
+│       ├── package.json
+│       ├── tsconfig.json
+│       ├── policies/
+│       │   ├── least-privilege-s3-policy.json
+│       │   └── trust-policy-ec2.json
+│       └── src/
+│           ├── compute_selector.ts
+│           ├── iam_evaluator.ts
+│           ├── test_day12.test.ts
+│           └── warmup_binary_search.ts
 ├── day-13/
 │   └── NOTES.md
 ├── day-14/
@@ -200,7 +214,7 @@ Target: minimum 13 problems solved and documented.
 | Day 09 | Merge Intervals | Medium | https://leetcode.com/problems/merge-intervals/ | [x] |
 | Day 10 | Product of Array Except Self | Medium | https://leetcode.com/problems/product-of-array-except-self/ | [x] |
 | Day 11 | Group Anagrams | Medium | https://leetcode.com/problems/group-anagrams/ | [x] |
-| Day 12 | | | | [ ] |
+| Day 12 | Binary Search | Easy | https://leetcode.com/problems/binary-search/ | [x] |
 | Day 13 | | | | [ ] |
 | Day 14 | | | | [ ] |
 | Day 15 | | | | [ ] |
