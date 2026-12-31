@@ -2,8 +2,8 @@
 
 **Author:** Vedant Anasune  
 **Role:** Full-stack AI Engineering Intern, Revvity (Joining: 4 January 2027)  
-**Overall Progress:** 12/15 days completed (80.00%)  
-**Latest Completed Day:** Day 12 (Completed on 31 December 2026)
+**Overall Progress:** 13/15 days completed (86.67%)  
+**Latest Completed Day:** Day 13 (Completed on 31 December 2026)
 
 ## Introduction
 
@@ -32,7 +32,7 @@ This repository tracks my 15-day pre-joining preparation plan ahead of starting 
 - [x] [Day 10 – React Fundamentals & Tailwind CSS](./day-10/) — Completed 30 December 2026 ([README.md](./day-10/README.md) | [NOTES.md](./day-10/NOTES.md) | [TERMINAL_LOG.md](./day-10/TERMINAL_LOG.md) | [react-tailwind-practice](./day-10/react-tailwind-practice/))
 - [x] [Day 11 – Docker & Containerization](./day-11/) — Completed 31 December 2026 ([README.md](./day-11/README.md) | [NOTES.md](./day-11/NOTES.md) | [TERMINAL_LOG.md](./day-11/TERMINAL_LOG.md) | [docker-practice](./day-11/docker-practice/))
 - [x] [Day 12 – Cloud Basics, IAM & Compute](./day-12/) — Completed 31 December 2026 ([README.md](./day-12/README.md) | [NOTES.md](./day-12/NOTES.md) | [TERMINAL_LOG.md](./day-12/TERMINAL_LOG.md) | [cloud-iam-compute](./day-12/cloud-iam-compute/))
-- [ ] [Day 13 – Storage & Databases: S3, DynamoDB, RDS](./day-13/)
+- [x] [Day 13 – Storage & Databases: S3, DynamoDB, RDS](./day-13/) — Completed 31 December 2026 ([README.md](./day-13/README.md) | [NOTES.md](./day-13/NOTES.md) | [TERMINAL_LOG.md](./day-13/TERMINAL_LOG.md) | [storage-databases-practice](./day-13/storage-databases-practice/))
 - [ ] [Day 14 – Serverless, Event-Driven Design, Monitoring & AWS AI Services](./day-14/)
 - [ ] [Day 15 – System Design, IaC, CI/CD & Final Review](./day-15/)
 
@@ -183,7 +183,15 @@ prejoin-practice/
 │           ├── test_day12.test.ts
 │           └── warmup_binary_search.ts
 ├── day-13/
-│   └── NOTES.md
+│   ├── README.md
+│   ├── NOTES.md
+│   ├── TERMINAL_LOG.md
+│   └── storage-databases-practice/
+│       ├── dynamodb_model.py
+│       ├── rds_repository.py
+│       ├── s3_storage_plan.py
+│       ├── test_day13.py
+│       └── warmup_top_k_frequent.py
 ├── day-14/
 │   └── NOTES.md
 └── day-15/
@@ -215,7 +223,7 @@ Target: minimum 13 problems solved and documented.
 | Day 10 | Product of Array Except Self | Medium | https://leetcode.com/problems/product-of-array-except-self/ | [x] |
 | Day 11 | Group Anagrams | Medium | https://leetcode.com/problems/group-anagrams/ | [x] |
 | Day 12 | Binary Search | Easy | https://leetcode.com/problems/binary-search/ | [x] |
-| Day 13 | | | | [ ] |
+| Day 13 | Top K Frequent Elements | Medium | https://leetcode.com/problems/top-k-frequent-elements/ | [x] |
 | Day 14 | | | | [ ] |
 | Day 15 | | | | [ ] |
 
