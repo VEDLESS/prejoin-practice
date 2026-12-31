@@ -2,8 +2,8 @@
 
 **Author:** Vedant Anasune  
 **Role:** Full-stack AI Engineering Intern, Revvity (Joining: 4 January 2027)  
-**Overall Progress:** 10/15 days completed (66.67%)  
-**Latest Completed Day:** Day 10 (Completed on 30 December 2026)
+**Overall Progress:** 11/15 days completed (73.33%)  
+**Latest Completed Day:** Day 11 (Completed on 31 December 2026)
 
 ## Introduction
 
@@ -30,7 +30,7 @@ This repository tracks my 15-day pre-joining preparation plan ahead of starting 
 - [x] [Day 08 – Design Patterns & Unit Testing](./day-08/) — Completed 30 December 2026 ([README.md](./day-08/README.md) | [NOTES.md](./day-08/NOTES.md) | [TERMINAL_LOG.md](./day-08/TERMINAL_LOG.md) | [design-patterns-testing](./day-08/design-patterns-testing/))
 - [x] [Day 09 – HTTP, REST APIs & API Clients](./day-09/) — Completed 30 December 2026 ([README.md](./day-09/README.md) | [NOTES.md](./day-09/NOTES.md) | [TERMINAL_LOG.md](./day-09/TERMINAL_LOG.md) | [rest-api-practice](./day-09/rest-api-practice/))
 - [x] [Day 10 – React Fundamentals & Tailwind CSS](./day-10/) — Completed 30 December 2026 ([README.md](./day-10/README.md) | [NOTES.md](./day-10/NOTES.md) | [TERMINAL_LOG.md](./day-10/TERMINAL_LOG.md) | [react-tailwind-practice](./day-10/react-tailwind-practice/))
-- [ ] [Day 11 – Docker & Containerization](./day-11/)
+- [x] [Day 11 – Docker & Containerization](./day-11/) — Completed 31 December 2026 ([README.md](./day-11/README.md) | [NOTES.md](./day-11/NOTES.md) | [TERMINAL_LOG.md](./day-11/TERMINAL_LOG.md) | [docker-practice](./day-11/docker-practice/))
 - [ ] [Day 12 – Cloud Basics, IAM & Compute](./day-12/)
 - [ ] [Day 13 – Storage & Databases: S3, DynamoDB, RDS](./day-13/)
 - [ ] [Day 14 – Serverless, Event-Driven Design, Monitoring & AWS AI Services](./day-14/)
@@ -151,7 +151,21 @@ prejoin-practice/
 │           ├── test_day10.test.ts
 │           └── warmup_product_except_self.ts
 ├── day-11/
-│   └── NOTES.md
+│   ├── README.md
+│   ├── NOTES.md
+│   ├── TERMINAL_LOG.md
+│   └── docker-practice/
+│       ├── .dockerignore
+│       ├── .env.example
+│       ├── Dockerfile
+│       ├── compose.yaml
+│       ├── package-lock.json
+│       ├── package.json
+│       ├── tsconfig.json
+│       └── src/
+│           ├── server.ts
+│           ├── test_day11.test.ts
+│           └── warmup_group_anagrams.ts
 ├── day-12/
 │   └── NOTES.md
 ├── day-13/
@@ -185,7 +199,7 @@ Target: minimum 13 problems solved and documented.
 | Day 08 | Maximum Subarray | Medium | https://leetcode.com/problems/maximum-subarray/ | [x] |
 | Day 09 | Merge Intervals | Medium | https://leetcode.com/problems/merge-intervals/ | [x] |
 | Day 10 | Product of Array Except Self | Medium | https://leetcode.com/problems/product-of-array-except-self/ | [x] |
-| Day 11 | | | | [ ] |
+| Day 11 | Group Anagrams | Medium | https://leetcode.com/problems/group-anagrams/ | [x] |
 | Day 12 | | | | [ ] |
 | Day 13 | | | | [ ] |
 | Day 14 | | | | [ ] |
