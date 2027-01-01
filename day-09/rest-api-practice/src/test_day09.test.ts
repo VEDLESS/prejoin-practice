@@ -62,6 +62,16 @@ describe("Day 09 REST Server & TaskApiClient", () => {
     );
   });
 
+  it("keeps the original task when the second field fails validation", async () => {
+    const original = await client.createTask({ title: "Before" });
+    const response = await fetch(`http://127.0.0.1:${(server.address() as AddressInfo).port}/api/tasks/${original.id}`, {
+      method: "PATCH",
+      body: JSON.stringify({ title: "After", status: "oops" }),
+    });
+    assert.equal(response.status, 400);
+    assert.deepEqual(await client.getTask(original.id), original);
+  });
+
   it("retries transient 503 responses until /api/unstable recovers", async () => {
     const health = await client.getUnstableHealth();
     assert.deepEqual(health, { status: "healthy", attempt: 3 });

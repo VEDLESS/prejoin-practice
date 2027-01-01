@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "type": "pdf",
+    "pages": 2,
+    "status": "done"
+  },
+  {
+    "id": "2",
+    "type": "image",
+    "pages": 1,
+    "status": "todo"
+  },
+  {
+    "id": "3",
+    "type": "pdf",
+    "pages": 4,
+    "status": "done"
+  }
+]

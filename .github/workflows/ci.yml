@@ -1,0 +1,50 @@
+name: Preparation checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run build
+      - run: npm test -- --maxWorkers=1
+      - name: Python practice and SQL
+        run: |
+          python -m unittest discover -s day-02
+          python -m unittest discover -s day-02/python-practice
+          python -m unittest discover -s day-13/storage-databases-practice
+          python - <<'PY'
+          import sqlite3
+          from pathlib import Path
+          rows = sqlite3.connect(":memory:").execute(Path("day-13/practice.sql").read_text()).fetchall()
+          assert rows == [('Sam', 'Guide', 4), ('Sam', 'Glossary', 3)]
+          PY
+      - name: Original daily projects (no Docker or AWS required)
+        run: |
+          set -eu
+          for manifest in day-*/*/package.json; do
+            (
+              cd "$(dirname "$manifest")"
+              echo "Checking $PWD"
+              if test -f package-lock.json; then npm ci; fi
+              npm run typecheck --if-present
+              npm run build --if-present
+              npm test
+            )
+          done

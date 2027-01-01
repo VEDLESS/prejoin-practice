@@ -37,7 +37,11 @@ async function readJsonBody(req: IncomingMessage): Promise<unknown> {
   if (!raw) {
     return {};
   }
-  return JSON.parse(raw) as unknown;
+  const parsed: unknown = JSON.parse(raw);
+  if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+    throw new SyntaxError("Expected a JSON object");
+  }
+  return parsed;
 }
 
 export function createRestServer(): Server {
@@ -87,7 +91,11 @@ export function createRestServer(): Server {
       if (method === "POST" && pathname === "/api/tasks") {
         const body = (await readJsonBody(req)) as Record<string, unknown>;
         const title = typeof body.title === "string" ? body.title.trim() : "";
-        const status = body.status === "done" ? "done" : "todo";
+        if (body.status !== undefined && body.status !== "todo" && body.status !== "done") {
+          sendJson(res, 400, { error: "status must be todo or done" });
+          return;
+        }
+        const status = body.status ?? "todo";
         if (!title) {
           sendJson(res, 400, { error: "title is required" });
           return;
@@ -114,21 +122,23 @@ export function createRestServer(): Server {
 
         if (method === "PATCH") {
           const body = (await readJsonBody(req)) as Record<string, unknown>;
+          const candidate = { ...existing };
           if (body.title !== undefined) {
             if (typeof body.title !== "string" || !body.title.trim()) {
               sendJson(res, 400, { error: "title must be a non-empty string" });
               return;
             }
-            existing.title = body.title.trim();
+            candidate.title = body.title.trim();
           }
           if (body.status !== undefined) {
             if (body.status !== "todo" && body.status !== "done") {
               sendJson(res, 400, { error: "status must be todo or done" });
               return;
             }
-            existing.status = body.status;
+            candidate.status = body.status;
           }
-          sendJson(res, 200, existing);
+          tasks.set(taskId, candidate);
+          sendJson(res, 200, candidate);
           return;
         }
 

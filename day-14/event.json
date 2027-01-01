@@ -1,0 +1,16 @@
+{
+  "Records": [
+    {
+      "messageId": "a",
+      "body": "{\"documentId\":\"42\",\"version\":\"1\"}"
+    },
+    {
+      "messageId": "b",
+      "body": "{\"documentId\":\"42\",\"version\":\"1\"}"
+    },
+    {
+      "messageId": "c",
+      "body": "{"
+    }
+  ]
+}

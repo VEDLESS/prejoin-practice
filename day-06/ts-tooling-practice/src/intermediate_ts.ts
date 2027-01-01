@@ -27,6 +27,7 @@ export type NullableFields<T> = { [K in keyof T]: T[K] | null };
 
 export function toPublicProfile(account: UserAccount): PublicUserProfile {
   const { passwordHash: _omitted, ...publicFields } = account;
+  void _omitted;
   return publicFields;
 }
 

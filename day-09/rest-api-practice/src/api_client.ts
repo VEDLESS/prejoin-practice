@@ -47,7 +47,8 @@ export class TaskApiClient {
     const url = `${this.baseUrl}${path}`;
 
     let lastError: unknown;
-    for (let attempt = 0; attempt <= this.maxRetries; attempt += 1) {
+    const retries = method === "GET" ? this.maxRetries : 0;
+    for (let attempt = 0; attempt <= retries; attempt += 1) {
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), timeoutMs);
 
@@ -85,7 +86,7 @@ export class TaskApiClient {
 
           const isRetryable =
             response.status === 429 || response.status >= 500;
-          if (!isRetryable || attempt === this.maxRetries) {
+          if (!isRetryable || attempt === retries) {
             throw apiError;
           }
           lastError = apiError;
@@ -93,12 +94,12 @@ export class TaskApiClient {
           return parsed as T;
         }
       } catch (error) {
-        // Do not retry 4xx ApiError or caller timeout aborts unnecessarily beyond maxRetries.
+        if (controller.signal.aborted || error instanceof SyntaxError) throw error;
         if (error instanceof ApiError && error.status < 500 && error.status !== 429) {
           throw error;
         }
         lastError = error;
-        if (attempt === this.maxRetries) {
+        if (attempt === retries) {
           throw error;
         }
       } finally {

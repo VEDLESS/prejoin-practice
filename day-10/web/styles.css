@@ -1,0 +1,8 @@
+@import "tailwindcss" source("./");
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}

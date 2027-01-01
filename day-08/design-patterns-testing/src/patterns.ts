@@ -61,6 +61,7 @@ export class FixedDelayStrategy implements RetryDelayStrategy {
   }
 
   delayMs(_attempt: number): number {
+    void _attempt;
     return this.ms;
   }
 }
