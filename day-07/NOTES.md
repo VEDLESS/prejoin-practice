@@ -115,3 +115,7 @@ Verified `npm run typecheck`, `npm run build`, and `npm test` output (`Node.js v
 ## Completion Status
 
 - [x] Day 07 completed (29 December 2026)
+
+## Refactoring review
+
+The document example separates format selection (factory), extraction (one class per format) and persistence (adapter). This avoids repeating storage calls inside format branches. Early validation keeps invalid files out of storage. A new extractor can be tested without changing DocumentService. A singleton shares one instance across callers, which is risky for mutable state in tests.

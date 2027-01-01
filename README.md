@@ -2,12 +2,12 @@
 
 **Author:** Vedant Anasune  
 **Role:** Full-stack AI Engineering Intern, Revvity (Joining: 4 January 2027)  
-**Overall Progress:** 15/15 days completed (100.00%)  
-**Latest Completed Day:** Day 15 (Completed on 1 January 2027)
+**Coverage** — 15 daily folders and 13 warm-up examples. Some practical exercises are pending.
+[Exercise map, run instructions and deferred items](REVIEW.md)
 
 ## Introduction
 
-This repository tracks my 15-day pre-joining preparation plan ahead of starting my Full-stack AI Engineering internship at Revvity. It serves as a structured workspace for daily notes, hands-on exercises, coding warm-ups, and self-assessments across core software engineering, web development, cloud infrastructure, and AI service fundamentals. Antigravity was used to assist with repository scaffolding and documentation organization, while I perform the practical exercises, setups, and coding tasks directly.
+This repository tracks my 15-day pre-joining preparation plan ahead of starting my Full-stack AI Engineering internship at Revvity. It serves as a structured workspace for daily notes, hands-on exercises, coding warm-ups, and self-assessments across core software engineering, web development, cloud infrastructure, and AI service fundamentals. AI coding tools assisted with implementation, testing and documentation. The roadmap dates track the original submissions. The exercise map records follow-up work and remaining gaps.
 
 ## Learning Objectives
 
@@ -36,7 +36,7 @@ This repository tracks my 15-day pre-joining preparation plan ahead of starting 
 - [x] [Day 14 – Serverless, Event-Driven Design, Monitoring & AWS AI Services](./day-14/) — Completed 1 January 2027 ([README.md](./day-14/README.md) | [NOTES.md](./day-14/NOTES.md) | [TERMINAL_LOG.md](./day-14/TERMINAL_LOG.md) | [serverless-ai-practice](./day-14/serverless-ai-practice/))
 - [x] [Day 15 – System Design, IaC, CI/CD & Final Review](./day-15/) — Completed 1 January 2027 ([README.md](./day-15/README.md) | [NOTES.md](./day-15/NOTES.md) | [TERMINAL_LOG.md](./day-15/TERMINAL_LOG.md) | [system-design-iac-cicd](./day-15/system-design-iac-cicd/))
 
-## Repository Structure
+## Repository Structure (original projects)
 
 ```text
 prejoin-practice/
@@ -257,6 +257,8 @@ Target: minimum 13 problems solved and documented.
 | Day 15 | LRU Cache | Medium | https://leetcode.com/problems/lru-cache/ | [x] |
 
 ## Final Self-Assessment
+
+These are the original provisional ratings. Independent proficiency still needs a hands-on review, particularly for Docker, AWS and CI.
 
 Rate confidence from 1 (needs foundational review) to 5 (ready to apply independently) upon completing the 15-day plan:
 

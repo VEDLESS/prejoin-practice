@@ -100,3 +100,7 @@ OK
 ## Completion Status
 
 - [x] Day 13 completed (31 December 2026)
+
+## Offline document access patterns
+
+Use PK = USER#7 and SK = DOC#42 to fetch a document for its owner. Store status, updatedAt and resultKey as attributes. Query the user partition with a DOC# prefix to list documents. For a per-user status list, use a secondary index with partition USER#7#STATUS#pending and sort key updatedAt#documentId. Move the index key on each status change. A status-only partition can concentrate writes. Use a conditional update on the expected version so an older event cannot overwrite a newer result.

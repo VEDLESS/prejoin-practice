@@ -124,3 +124,7 @@ Verified `npm run typecheck`, `npm run build`, and `npm test` output (`Node.js v
 ## Completion Status
 
 - [x] Day 12 completed (31 December 2026)
+
+## Policy walkthrough
+
+In cloud-iam-compute/policies/read-bucket.json, ListBucket applies to the bucket ARN. GetObject applies to keys inside it. Neither grants write access. The separate write-table.json is an example permissions policy for a Lambda execution role. PutItem writes only to Documents in the example region and account. The role must separately trust Lambda. PutItem can overwrite an item, so use a conditional expression for create-only behavior.

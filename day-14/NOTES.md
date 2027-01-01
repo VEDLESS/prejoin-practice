@@ -125,3 +125,7 @@ Verified `npm run typecheck`, `npm run build`, and `npm test` output (`Node.js v
 ## Completion Status
 
 - [x] Day 14 completed (1 January 2027)
+
+## Local handler limitations
+
+The sample event is simplified. parseMessage throws on invalid input. The batch handler catches each failed record and returns its message ID for retry. A real standard SQS event source must enable ReportBatchItemFailures. The local Set only covers one running instance. Production workers would need a durable conditional claim per document and version, safe repeated writes, and recovery after interrupted processing.

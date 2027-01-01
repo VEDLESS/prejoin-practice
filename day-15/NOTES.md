@@ -124,3 +124,15 @@ Verified `npm run typecheck`, `npm run build`, and `npm test` output (`Node.js v
 ## Completion Status
 
 - [x] Day 15 completed (1 January 2027)
+
+## Three-service design
+
+~~~text
+1. Upload (sync)   Browser -> API Gateway -> upload Lambda -> pending DynamoDB record
+                   Browser -> signed PUT -> private S3
+2. Extract (async) S3 notification -> SQS -> worker Lambda -> Textract
+                   Worker -> S3 result + DynamoDB status, repeated failures -> DLQ
+3. Read (sync)     Browser -> API Gateway -> results Lambda -> DynamoDB -> signed result URL
+~~~
+
+Check ownership before issuing either URL. Return a document ID immediately and poll for completion. A versioned job key protects against replay. Monitor queue age, processing failures and DLQ depth. The active workflow lives in .github/workflows/ci.yml at the repository root. The older nested file is an example only.
