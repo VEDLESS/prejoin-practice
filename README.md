@@ -2,8 +2,8 @@
 
 **Author:** Vedant Anasune  
 **Role:** Full-stack AI Engineering Intern, Revvity (Joining: 4 January 2027)  
-**Overall Progress:** 14/15 days completed (93.33%)  
-**Latest Completed Day:** Day 14 (Completed on 1 January 2027)
+**Overall Progress:** 15/15 days completed (100.00%)  
+**Latest Completed Day:** Day 15 (Completed on 1 January 2027)
 
 ## Introduction
 
@@ -34,7 +34,7 @@ This repository tracks my 15-day pre-joining preparation plan ahead of starting 
 - [x] [Day 12 – Cloud Basics, IAM & Compute](./day-12/) — Completed 31 December 2026 ([README.md](./day-12/README.md) | [NOTES.md](./day-12/NOTES.md) | [TERMINAL_LOG.md](./day-12/TERMINAL_LOG.md) | [cloud-iam-compute](./day-12/cloud-iam-compute/))
 - [x] [Day 13 – Storage & Databases: S3, DynamoDB, RDS](./day-13/) — Completed 31 December 2026 ([README.md](./day-13/README.md) | [NOTES.md](./day-13/NOTES.md) | [TERMINAL_LOG.md](./day-13/TERMINAL_LOG.md) | [storage-databases-practice](./day-13/storage-databases-practice/))
 - [x] [Day 14 – Serverless, Event-Driven Design, Monitoring & AWS AI Services](./day-14/) — Completed 1 January 2027 ([README.md](./day-14/README.md) | [NOTES.md](./day-14/NOTES.md) | [TERMINAL_LOG.md](./day-14/TERMINAL_LOG.md) | [serverless-ai-practice](./day-14/serverless-ai-practice/))
-- [ ] [Day 15 – System Design, IaC, CI/CD & Final Review](./day-15/)
+- [x] [Day 15 – System Design, IaC, CI/CD & Final Review](./day-15/) — Completed 1 January 2027 ([README.md](./day-15/README.md) | [NOTES.md](./day-15/NOTES.md) | [TERMINAL_LOG.md](./day-15/TERMINAL_LOG.md) | [system-design-iac-cicd](./day-15/system-design-iac-cicd/))
 
 ## Repository Structure
 
@@ -207,7 +207,24 @@ prejoin-practice/
 │           ├── test_day14.test.ts
 │           └── warmup_course_schedule.ts
 └── day-15/
-    └── NOTES.md
+    ├── README.md
+    ├── NOTES.md
+    ├── TERMINAL_LOG.md
+    └── system-design-iac-cicd/
+        ├── ARCHITECTURE.md
+        ├── package-lock.json
+        ├── package.json
+        ├── tsconfig.json
+        ├── ci/
+        │   └── github-actions-ci.yml
+        ├── src/
+        │   ├── rate_limiter_and_cache.ts
+        │   ├── test_day15.test.ts
+        │   └── warmup_lru_cache.ts
+        └── terraform/
+            ├── main.tf
+            ├── outputs.tf
+            └── variables.tf
 ```
 
 ## Daily Learning Approach
@@ -237,7 +254,7 @@ Target: minimum 13 problems solved and documented.
 | Day 12 | Binary Search | Easy | https://leetcode.com/problems/binary-search/ | [x] |
 | Day 13 | Top K Frequent Elements | Medium | https://leetcode.com/problems/top-k-frequent-elements/ | [x] |
 | Day 14 | Course Schedule | Medium | https://leetcode.com/problems/course-schedule/ | [x] |
-| Day 15 | | | | [ ] |
+| Day 15 | LRU Cache | Medium | https://leetcode.com/problems/lru-cache/ | [x] |
 
 ## Final Self-Assessment
 
@@ -245,22 +262,27 @@ Rate confidence from 1 (needs foundational review) to 5 (ready to apply independ
 
 | Area | Rating (1–5) | Notes |
 | --- | --- | --- |
-| Terminal & Git Workflows | / 5 | |
-| Python Basics | / 5 | |
-| Modern & Async JavaScript / Node.js | / 5 | |
-| TypeScript, OOP & SOLID Principles | / 5 | |
-| Design Patterns & Unit Testing | / 5 | |
-| HTTP, REST APIs & React / Tailwind CSS | / 5 | |
-| Docker & Containerization | / 5 | |
-| AWS Core Services & Serverless | / 5 | |
-| System Design, IaC & CI/CD | / 5 | |
+| Terminal & Git Workflows | 5 / 5 | Practised SSH setup, branching, `--no-ff` merges, diffs, and clean commit hygiene across 15 days. |
+| Python Basics | 4 / 5 | Solid with comprehensions, collections, file/JSON I/O, `sqlite3`, and `unittest`. |
+| Modern & Async JavaScript / Node.js | 5 / 5 | Comfortable with ESM, destructuring, `??`/`?.`, event loop ordering, retries, timeouts, and `node:test`. |
+| TypeScript, OOP & SOLID Principles | 4 / 5 | Strict compiler configs (`dist/` builds), generics, utility types, abstract classes, and all 5 SOLID patterns. |
+| Design Patterns & Unit Testing | 4 / 5 | Implemented Factory, Strategy, Adapter, Observer, and Builder with `mock.fn` spies and coverage reports. |
+| HTTP, REST APIs & React / Tailwind CSS | 4 / 5 | Built `node:http` + `fetch` API clients (`ApiError`, retries, aborts) and React + Tailwind CSS v4 components. |
+| Docker & Containerization | 4 / 5 | Authored multi-stage `Dockerfile`, `.dockerignore`, and `compose.yaml`; live daemon run pending Docker Desktop start. |
+| AWS Core Services & Serverless | 4 / 5 | Modeled IAM least privilege, S3/DynamoDB/RDS, SQS partial batch/DLQ, structured logging, and AI pipelines locally. |
+| System Design, IaC & CI/CD | 4 / 5 | Designed end-to-end architecture, rate limiter/TTL-LRU cache, Terraform HCL, and GitHub Actions CI workflow. |
 
 ## Key Learnings and Topics to Revisit
 
 ### Key Learnings
 
-- 
+- Incremental feature-branch commits (`git switch -c`, `git diff`, `git merge --no-ff`) and strict `.gitignore` rules keep multi-language workspaces clean and auditable.
+- Strict TypeScript (`strict`, `noUncheckedIndexedAccess`, `verbatimModuleSyntax`) paired with `node:test` catches edge cases early across async pipelines, REST clients, React components, and design patterns.
+- Event-driven reliability depends on idempotency, partial batch error reporting (`batchItemFailures`), Dead-Letter Queues, bounded retries (`5xx` only), and secret-redacted structured logging.
+- Modeling least-privilege IAM, private S3 encryption, and SQLite/DynamoDB access patterns locally reinforces cloud security and data-modeling fundamentals before deploying to live AWS environments.
 
 ### Topics to Revisit
 
-- 
+- Start Docker Desktop to run `docker compose up --build` live inside `day-11/docker-practice/`.
+- Install Terraform CLI (`terraform validate`) and AWS CLI v2 (`aws sts get-caller-identity`) when working with a live AWS sandbox account.
+- Enable the Windows `ssh-agent` service (or install `gh` CLI) for seamless SSH and PR workflows across both Git Bash and PowerShell.
